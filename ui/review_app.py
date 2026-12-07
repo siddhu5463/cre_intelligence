@@ -42,8 +42,10 @@ labels = [f"{t['record_type']} · {t['record_id']} · conf {t['confidence']}" fo
 task = tasks[st.sidebar.radio("Task", range(len(tasks)), format_func=lambda i: labels[i])]
 
 st.subheader(f"{task['record_type']} → {task['record_id']}")
-st.caption(f"agent {task['agent_name']} v{task['agent_version']} · prompt {task['prompt_version']} · "
-           f"confidence {task['confidence']}")
+st.caption(
+    f"agent {task['agent_name']} v{task['agent_version']} · prompt {task['prompt_version']} · "
+    f"confidence {task['confidence']}"
+)
 if task.get("reason"):
     st.warning("Escalated because: " + task["reason"])
 
@@ -78,7 +80,9 @@ with right:
     st.markdown("#### Proposed change")
     change = dict(task["change_set"])
     change.pop("citations", None)
-    edited = st.text_area("Change set (edit to correct values)", json.dumps(change, indent=2, default=str), height=320)
+    edited = st.text_area(
+        "Change set (edit to correct values)", json.dumps(change, indent=2, default=str), height=320
+    )
     st.markdown("#### Citations")
     for e in evidence:
         if e.get("field"):
@@ -88,13 +92,22 @@ with right:
     if status == "pending":
         c1, c2, c3 = st.columns(3)
         if c1.button("Approve", type="primary"):
-            st.write(api("POST", f"/v1/reviews/{task['id']}/decision", json={"decision": "approve", "note": note}))
+            st.write(
+                api("POST", f"/v1/reviews/{task['id']}/decision", json={"decision": "approve", "note": note})
+            )
         if c2.button("Save edits & approve"):
             edits = {k: v for k, v in json.loads(edited).items() if change.get(k) != v}
-            st.write(api("POST", f"/v1/reviews/{task['id']}/decision",
-                         json={"decision": "edit", "edits": edits, "note": note}))
+            st.write(
+                api(
+                    "POST",
+                    f"/v1/reviews/{task['id']}/decision",
+                    json={"decision": "edit", "edits": edits, "note": note},
+                )
+            )
         if c3.button("Reject"):
-            st.write(api("POST", f"/v1/reviews/{task['id']}/decision", json={"decision": "reject", "note": note}))
+            st.write(
+                api("POST", f"/v1/reviews/{task['id']}/decision", json={"decision": "reject", "note": note})
+            )
     if task.get("record_id"):
         with st.expander("Audit history"):
             st.json(api("GET", f"/v1/audit?record_id={task['record_id']}") or [])
