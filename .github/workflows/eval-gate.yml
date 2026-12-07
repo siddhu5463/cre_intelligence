@@ -1,0 +1,53 @@
+name: eval-gate
+on:
+  pull_request:
+    paths: ["agents/**", "prompts/**", "src/cre/graphs/**", "src/cre/extractors/**", "src/cre/rag/**",
+            "evals/**", "src/cre/citations.py", "src/cre/normalize.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with: {python-version: "3.12"}
+      - run: uv pip install --system -e ".[dev]"
+      - name: Build eval data
+        run: |
+          python scripts/make_sample_data.py
+          python scripts/generate_dq_dataset.py
+          python scripts/generate_leases.py --n 150
+      - name: Offline baseline evals (always)
+        id: offline
+        run: python evals/run_evals.py --agent all --provider heuristic | tee eval-offline.md
+      - name: Claude evals on a fixed 40-case sample (when the API key secret exists)
+        if: ${{ env.HAS_KEY == 'true' }}
+        env:
+          HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          python evals/run_evals.py --agent lease_extractor --provider anthropic --limit 40 | tee eval-claude.md
+          python evals/run_evals.py --agent ownership_researcher --provider anthropic --limit 20 | tee -a eval-claude.md
+      - name: Post results to the PR
+        if: always() && github.event_name == 'pull_request'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            let body = '';
+            for (const f of ['eval-offline.md', 'eval-claude.md']) {
+              if (fs.existsSync(f)) body += fs.readFileSync(f, 'utf8') + '\n';
+            }
+            if (!body) body = 'Evals did not produce a report; see the job log.';
+            await github.rest.issues.createComment({
+              owner: context.repo.owner, repo: context.repo.repo,
+              issue_number: context.issue.number, body: body.slice(0, 60000),
+            });
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: eval-reports, path: evals/reports/}

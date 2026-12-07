@@ -1,0 +1,19 @@
+name: ownership_researcher
+version: "1.1.0"
+description: Follows deed -> LLC -> managing member -> parent company, citing every hop.
+pattern: react
+model: claude-opus-5-5
+model_candidates: [claude-haiku-5-5, claude-sonnet-5-5, claude-opus-5-5]
+prompt: ownership_researcher
+effort: medium
+tools: [lookup_property, match_address, lookup_deeds, lookup_entity, search_sec_filings]
+budgets:
+  max_steps: 8
+  max_tool_calls: 10
+  max_cost_usd: 0.08
+thresholds:
+  auto_approve_confidence: 0.9
+escalation:
+  - step cap or cost cap hit
+  - conflicting deeds or owners
+  - any hop without a source

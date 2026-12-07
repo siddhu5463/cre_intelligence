@@ -1,0 +1,1238 @@
+[
+ {
+  "name": "1310 Park Avenue Fee LLC",
+  "dos_id": "8038374",
+  "filing_date": "2012-08-19",
+  "process_address": "c/o Atlas Park Holdings 1 LLC, 384 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Atlas Park Holdings 1 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Atlas Park Holdings 1 LLC",
+  "dos_id": "1109031",
+  "filing_date": "2010-12-14",
+  "process_address": "c/o Atlas Park Mezz 1 LLC, 448 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Atlas Park Mezz 1 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Atlas Park Mezz 1 LLC",
+  "dos_id": "5661907",
+  "filing_date": "2009-04-25",
+  "process_address": "c/o Meridian Tower Partners REIT, 444 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "780 Madison Avenue Owner LLC",
+  "dos_id": "4823498",
+  "filing_date": "2014-02-28",
+  "process_address": "c/o Beacon Madison Holdings 2 LLC, 338 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Beacon Madison Holdings 2 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Beacon Madison Holdings 2 LLC",
+  "dos_id": "2694522",
+  "filing_date": "2017-05-15",
+  "process_address": "c/o Cobalt Avenue Realty Corp., 750 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "760 Lexington Avenue Property LLC",
+  "dos_id": "1538552",
+  "filing_date": "2015-07-09",
+  "process_address": "c/o Cedar Lexington Holdings 3 LLC, 167 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Cedar Lexington Holdings 3 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Cedar Lexington Holdings 3 LLC",
+  "dos_id": "4539704",
+  "filing_date": "2023-12-11",
+  "process_address": "c/o Summit Ledger Office Fund, 317 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "1318 Fifth Avenue Property LLC",
+  "dos_id": "3684052",
+  "filing_date": "2018-10-03",
+  "process_address": "c/o Delta Fifth Holdings 4 LLC, 494 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Delta Fifth Holdings 4 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Delta Fifth Holdings 4 LLC",
+  "dos_id": "7402509",
+  "filing_date": "2024-08-17",
+  "process_address": "c/o Cobalt Avenue Realty Corp., 357 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "1398 Avenue of the Americas Fee LLC",
+  "dos_id": "3710343",
+  "filing_date": "2022-09-01",
+  "process_address": "c/o Ember the Holdings 5 LLC, 713 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Ember the Holdings 5 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Ember the Holdings 5 LLC",
+  "dos_id": "6438436",
+  "filing_date": "2020-01-04",
+  "process_address": "c/o Blue Pier Capital Holdings, 471 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "120 Seventh Avenue Owner LLC",
+  "dos_id": "9683481",
+  "filing_date": "2019-02-08",
+  "process_address": "c/o Falcon Seventh Holdings 6 LLC, 330 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Falcon Seventh Holdings 6 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Falcon Seventh Holdings 6 LLC",
+  "dos_id": "2074176",
+  "filing_date": "2015-01-19",
+  "process_address": "c/o Falcon Seventh Mezz 6 LLC, 667 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Falcon Seventh Mezz 6 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Falcon Seventh Mezz 6 LLC",
+  "dos_id": "4860684",
+  "filing_date": "2023-04-01",
+  "process_address": "c/o Granite Spire Properties Inc., 172 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "140 Third Avenue Owner LLC",
+  "dos_id": "8835373",
+  "filing_date": "2006-11-21",
+  "process_address": "c/o Garnet Third Holdings 7 LLC, 761 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Garnet Third Holdings 7 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Garnet Third Holdings 7 LLC",
+  "dos_id": "2651177",
+  "filing_date": "2006-07-24",
+  "process_address": "c/o Garnet Third Mezz 7 LLC, 447 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Garnet Third Mezz 7 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Garnet Third Mezz 7 LLC",
+  "dos_id": "2833230",
+  "filing_date": "2012-04-07",
+  "process_address": "c/o Summit Ledger Office Fund, 649 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "866 Broadway Owner LLC",
+  "dos_id": "5449368",
+  "filing_date": "2019-05-14",
+  "process_address": "c/o Harbor Broadway Holdings 8 LLC, 813 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Harbor Broadway Holdings 8 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Harbor Broadway Holdings 8 LLC",
+  "dos_id": "9164991",
+  "filing_date": "2009-04-10",
+  "process_address": "c/o Harborline Realty Trust, 322 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "1533 West 42nd Street Owner LLC",
+  "dos_id": "1666754",
+  "filing_date": "2024-02-14",
+  "process_address": "c/o Meridian Tower Partners REIT, 773 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "420 East 52nd Street Owner LLC",
+  "dos_id": "3222252",
+  "filing_date": "2016-02-08",
+  "process_address": "c/o Juniper 52nd Holdings 10 LLC, 478 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Juniper 52nd Holdings 10 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Juniper 52nd Holdings 10 LLC",
+  "dos_id": "5781295",
+  "filing_date": "2010-08-27",
+  "process_address": "c/o Juniper 52nd Mezz 10 LLC, 656 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Juniper 52nd Mezz 10 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Juniper 52nd Mezz 10 LLC",
+  "dos_id": "6075395",
+  "filing_date": "2024-11-17",
+  "process_address": "c/o Meridian Tower Partners REIT, 108 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "277 West 57th Street Fee LLC",
+  "dos_id": "3194789",
+  "filing_date": "2013-03-24",
+  "process_address": "c/o Keystone 57th Holdings 11 LLC, 552 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Keystone 57th Holdings 11 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Keystone 57th Holdings 11 LLC",
+  "dos_id": "8175395",
+  "filing_date": "2022-01-04",
+  "process_address": "c/o Keystone 57th Mezz 11 LLC, 177 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Keystone 57th Mezz 11 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Keystone 57th Mezz 11 LLC",
+  "dos_id": "3500715",
+  "filing_date": "2022-01-27",
+  "process_address": "c/o Blue Pier Capital Holdings, 478 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "263 Water Street Fee LLC",
+  "dos_id": "7907400",
+  "filing_date": "2012-05-06",
+  "process_address": "c/o Linden Water Holdings 12 LLC, 906 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Linden Water Holdings 12 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Linden Water Holdings 12 LLC",
+  "dos_id": "2813543",
+  "filing_date": "2017-01-28",
+  "process_address": "c/o Cobalt Avenue Realty Corp., 581 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "944 Hudson Street Property LLC",
+  "dos_id": "5453786",
+  "filing_date": "2006-02-20",
+  "process_address": "c/o Monarch Hudson Holdings 13 LLC, 544 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Monarch Hudson Holdings 13 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Monarch Hudson Holdings 13 LLC",
+  "dos_id": "6799667",
+  "filing_date": "2015-07-20",
+  "process_address": "c/o Monarch Hudson Mezz 13 LLC, 623 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Monarch Hudson Mezz 13 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Monarch Hudson Mezz 13 LLC",
+  "dos_id": "2940214",
+  "filing_date": "2017-10-07",
+  "process_address": "c/o Blue Pier Capital Holdings, 360 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "5 Wall Street Fee LLC",
+  "dos_id": "5960271",
+  "filing_date": "2022-03-07",
+  "process_address": "c/o Lattice Urban Properties Trust, 530 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "1262 Maiden Lane Property LLC",
+  "dos_id": "6623525",
+  "filing_date": "2007-04-22",
+  "process_address": "c/o Onyx Maiden Holdings 15 LLC, 417 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Onyx Maiden Holdings 15 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Onyx Maiden Holdings 15 LLC",
+  "dos_id": "4768844",
+  "filing_date": "2011-03-01",
+  "process_address": "c/o Onyx Maiden Mezz 15 LLC, 147 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Onyx Maiden Mezz 15 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Onyx Maiden Mezz 15 LLC",
+  "dos_id": "5107776",
+  "filing_date": "2020-10-28",
+  "process_address": "c/o Lattice Urban Properties Trust, 886 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "850 West 34th Street Property LLC",
+  "dos_id": "8658158",
+  "filing_date": "2009-08-22",
+  "process_address": "c/o Pinnacle 34th Holdings 16 LLC, 643 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Pinnacle 34th Holdings 16 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Pinnacle 34th Holdings 16 LLC",
+  "dos_id": "6323376",
+  "filing_date": "2019-10-27",
+  "process_address": "c/o Meridian Tower Partners REIT, 836 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "327 Varick Street Fee LLC",
+  "dos_id": "6363836",
+  "filing_date": "2022-02-05",
+  "process_address": "c/o Quarry Varick Holdings 17 LLC, 254 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Quarry Varick Holdings 17 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Quarry Varick Holdings 17 LLC",
+  "dos_id": "4879923",
+  "filing_date": "2017-12-05",
+  "process_address": "c/o Summit Ledger Office Fund, 823 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "850 Park Avenue South Fee LLC",
+  "dos_id": "4700025",
+  "filing_date": "2020-04-09",
+  "process_address": "c/o Raven Avenue Holdings 18 LLC, 546 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Raven Avenue Holdings 18 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Raven Avenue Holdings 18 LLC",
+  "dos_id": "9147720",
+  "filing_date": "2005-07-11",
+  "process_address": "c/o Raven Avenue Mezz 18 LLC, 784 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Raven Avenue Mezz 18 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Raven Avenue Mezz 18 LLC",
+  "dos_id": "7783308",
+  "filing_date": "2010-08-05",
+  "process_address": "c/o Harborline Realty Trust, 737 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "1214 Park Avenue Owner LLC",
+  "dos_id": "1325197",
+  "filing_date": "2022-01-12",
+  "process_address": "c/o Sterling Park Holdings 19 LLC, 329 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Sterling Park Holdings 19 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Sterling Park Holdings 19 LLC",
+  "dos_id": "2151225",
+  "filing_date": "2006-01-08",
+  "process_address": "c/o Sterling Park Mezz 19 LLC, 304 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Sterling Park Mezz 19 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Sterling Park Mezz 19 LLC",
+  "dos_id": "1341919",
+  "filing_date": "2024-03-08",
+  "process_address": "c/o Lattice Urban Properties Trust, 229 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "1156 Madison Avenue Property LLC",
+  "dos_id": "2275009",
+  "filing_date": "2023-12-27",
+  "process_address": "c/o Granite Spire Properties Inc., 742 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "1428 Lexington Avenue Owner LLC",
+  "dos_id": "3955087",
+  "filing_date": "2021-11-09",
+  "process_address": "c/o Atlas Lexington Holdings 21 LLC, 730 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Atlas Lexington Holdings 21 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Atlas Lexington Holdings 21 LLC",
+  "dos_id": "9111742",
+  "filing_date": "2019-07-27",
+  "process_address": "c/o Atlas Lexington Mezz 21 LLC, 848 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Atlas Lexington Mezz 21 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Atlas Lexington Mezz 21 LLC",
+  "dos_id": "5502929",
+  "filing_date": "2015-04-27",
+  "process_address": "c/o Lattice Urban Properties Trust, 188 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "500 Fifth Avenue Property LLC",
+  "dos_id": "9667566",
+  "filing_date": "2011-02-08",
+  "process_address": "c/o Beacon Fifth Holdings 22 LLC, 837 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Beacon Fifth Holdings 22 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Beacon Fifth Holdings 22 LLC",
+  "dos_id": "7818732",
+  "filing_date": "2020-09-25",
+  "process_address": "c/o Northgate Office REIT, 346 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "918 Avenue of the Americas Property LLC",
+  "dos_id": "6294016",
+  "filing_date": "2008-12-18",
+  "process_address": "c/o Cedar the Holdings 23 LLC, 880 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Cedar the Holdings 23 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Cedar the Holdings 23 LLC",
+  "dos_id": "4106298",
+  "filing_date": "2011-04-24",
+  "process_address": "c/o Lattice Urban Properties Trust, 595 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "1224 Seventh Avenue Owner LLC",
+  "dos_id": "5770422",
+  "filing_date": "2020-08-15",
+  "process_address": "c/o Blue Pier Capital Holdings, 448 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "518 Third Avenue Owner LLC",
+  "dos_id": "5988757",
+  "filing_date": "2023-07-10",
+  "process_address": "c/o Ember Third Holdings 25 LLC, 682 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Ember Third Holdings 25 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Ember Third Holdings 25 LLC",
+  "dos_id": "2010496",
+  "filing_date": "2024-12-04",
+  "process_address": "c/o Blue Pier Capital Holdings, 881 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "543 Broadway Property LLC",
+  "dos_id": "4318855",
+  "filing_date": "2018-02-18",
+  "process_address": "c/o Summit Ledger Office Fund, 330 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "293 West 42nd Street Fee LLC",
+  "dos_id": "5200476",
+  "filing_date": "2005-02-08",
+  "process_address": "c/o Garnet 42nd Holdings 27 LLC, 790 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Garnet 42nd Holdings 27 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Garnet 42nd Holdings 27 LLC",
+  "dos_id": "1348050",
+  "filing_date": "2013-10-02",
+  "process_address": "c/o Garnet 42nd Mezz 27 LLC, 881 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Garnet 42nd Mezz 27 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Garnet 42nd Mezz 27 LLC",
+  "dos_id": "3939212",
+  "filing_date": "2020-09-21",
+  "process_address": "c/o Blue Pier Capital Holdings, 552 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "1200 East 52nd Street Property LLC",
+  "dos_id": "8630712",
+  "filing_date": "2007-06-09",
+  "process_address": "c/o Harbor 52nd Holdings 28 LLC, 431 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Harbor 52nd Holdings 28 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Harbor 52nd Holdings 28 LLC",
+  "dos_id": "2944841",
+  "filing_date": "2017-09-27",
+  "process_address": "c/o Harbor 52nd Mezz 28 LLC, 101 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Harbor 52nd Mezz 28 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Harbor 52nd Mezz 28 LLC",
+  "dos_id": "8750676",
+  "filing_date": "2018-01-07",
+  "process_address": "c/o Granite Spire Properties Inc., 630 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "1282 West 57th Street Owner LLC",
+  "dos_id": "4769851",
+  "filing_date": "2008-08-04",
+  "process_address": "c/o Ivory 57th Holdings 29 LLC, 763 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Ivory 57th Holdings 29 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Ivory 57th Holdings 29 LLC",
+  "dos_id": "3583206",
+  "filing_date": "2020-12-10",
+  "process_address": "c/o Meridian Tower Partners REIT, 621 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "990 Water Street Property LLC",
+  "dos_id": "6790218",
+  "filing_date": "2015-09-25",
+  "process_address": "c/o Juniper Water Holdings 30 LLC, 656 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Juniper Water Holdings 30 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Juniper Water Holdings 30 LLC",
+  "dos_id": "7328534",
+  "filing_date": "2019-06-28",
+  "process_address": "c/o Juniper Water Mezz 30 LLC, 293 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Juniper Water Mezz 30 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Juniper Water Mezz 30 LLC",
+  "dos_id": "5006492",
+  "filing_date": "2023-07-08",
+  "process_address": "c/o Meridian Tower Partners REIT, 976 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "653 Hudson Street Owner LLC",
+  "dos_id": "2255409",
+  "filing_date": "2020-05-11",
+  "process_address": "c/o Keystone Hudson Holdings 31 LLC, 738 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Keystone Hudson Holdings 31 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Keystone Hudson Holdings 31 LLC",
+  "dos_id": "7668663",
+  "filing_date": "2007-06-28",
+  "process_address": "c/o Keystone Hudson Mezz 31 LLC, 790 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Keystone Hudson Mezz 31 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Keystone Hudson Mezz 31 LLC",
+  "dos_id": "9952696",
+  "filing_date": "2017-06-21",
+  "process_address": "c/o Lattice Urban Properties Trust, 835 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "1266 Wall Street Property LLC",
+  "dos_id": "8225725",
+  "filing_date": "2009-04-17",
+  "process_address": "c/o Linden Wall Holdings 32 LLC, 521 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Linden Wall Holdings 32 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Linden Wall Holdings 32 LLC",
+  "dos_id": "4020853",
+  "filing_date": "2010-03-03",
+  "process_address": "c/o Meridian Tower Partners REIT, 724 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "1021 Maiden Lane Fee LLC",
+  "dos_id": "6068760",
+  "filing_date": "2011-07-28",
+  "process_address": "c/o Monarch Maiden Holdings 33 LLC, 594 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Monarch Maiden Holdings 33 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Monarch Maiden Holdings 33 LLC",
+  "dos_id": "2789344",
+  "filing_date": "2012-07-19",
+  "process_address": "c/o Blue Pier Capital Holdings, 467 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "46 West 34th Street Owner LLC",
+  "dos_id": "7121355",
+  "filing_date": "2009-02-10",
+  "process_address": "c/o Nimbus 34th Holdings 34 LLC, 434 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Nimbus 34th Holdings 34 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Nimbus 34th Holdings 34 LLC",
+  "dos_id": "7970985",
+  "filing_date": "2010-04-05",
+  "process_address": "c/o Blue Pier Capital Holdings, 905 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "1029 Varick Street Property LLC",
+  "dos_id": "2515030",
+  "filing_date": "2017-01-09",
+  "process_address": "c/o Meridian Tower Partners REIT, 649 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "756 Park Avenue South Fee LLC",
+  "dos_id": "3345069",
+  "filing_date": "2006-01-10",
+  "process_address": "c/o Pinnacle Avenue Holdings 36 LLC, 604 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Pinnacle Avenue Holdings 36 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Pinnacle Avenue Holdings 36 LLC",
+  "dos_id": "2948178",
+  "filing_date": "2008-04-18",
+  "process_address": "c/o Harborline Realty Trust, 238 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "760 Park Avenue Property LLC",
+  "dos_id": "7017548",
+  "filing_date": "2006-07-09",
+  "process_address": "c/o Cobalt Avenue Realty Corp., 294 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "188 Madison Avenue Owner LLC",
+  "dos_id": "5205279",
+  "filing_date": "2010-02-22",
+  "process_address": "c/o Raven Madison Holdings 38 LLC, 987 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Raven Madison Holdings 38 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Raven Madison Holdings 38 LLC",
+  "dos_id": "1432519",
+  "filing_date": "2009-01-12",
+  "process_address": "c/o Northgate Office REIT, 908 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "34 Lexington Avenue Fee LLC",
+  "dos_id": "8684678",
+  "filing_date": "2005-01-16",
+  "process_address": "c/o Lattice Urban Properties Trust, 967 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "1406 Fifth Avenue Property LLC",
+  "dos_id": "8215376",
+  "filing_date": "2019-04-14",
+  "process_address": "c/o Tidal Fifth Holdings 40 LLC, 447 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Tidal Fifth Holdings 40 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Tidal Fifth Holdings 40 LLC",
+  "dos_id": "8608449",
+  "filing_date": "2017-07-24",
+  "process_address": "c/o Lattice Urban Properties Trust, 197 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "642 Avenue of the Americas Owner LLC",
+  "dos_id": "8095702",
+  "filing_date": "2006-05-20",
+  "process_address": "c/o Lattice Urban Properties Trust, 419 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "1184 Seventh Avenue Property LLC",
+  "dos_id": "4026879",
+  "filing_date": "2013-12-25",
+  "process_address": "c/o Beacon Seventh Holdings 42 LLC, 416 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Beacon Seventh Holdings 42 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Beacon Seventh Holdings 42 LLC",
+  "dos_id": "6701311",
+  "filing_date": "2016-01-06",
+  "process_address": "c/o Meridian Tower Partners REIT, 990 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "144 Third Avenue Fee LLC",
+  "dos_id": "8434202",
+  "filing_date": "2018-08-20",
+  "process_address": "c/o Lattice Urban Properties Trust, 552 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "443 Broadway Owner LLC",
+  "dos_id": "5286905",
+  "filing_date": "2014-06-04",
+  "process_address": "c/o Delta Broadway Holdings 44 LLC, 107 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Delta Broadway Holdings 44 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Delta Broadway Holdings 44 LLC",
+  "dos_id": "9344741",
+  "filing_date": "2018-03-05",
+  "process_address": "c/o Blue Pier Capital Holdings, 489 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "1146 West 42nd Street Property LLC",
+  "dos_id": "1349914",
+  "filing_date": "2015-03-26",
+  "process_address": "c/o Ember 42nd Holdings 45 LLC, 732 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Ember 42nd Holdings 45 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Ember 42nd Holdings 45 LLC",
+  "dos_id": "8719145",
+  "filing_date": "2016-02-14",
+  "process_address": "c/o Ember 42nd Mezz 45 LLC, 964 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Ember 42nd Mezz 45 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Ember 42nd Mezz 45 LLC",
+  "dos_id": "2776088",
+  "filing_date": "2012-07-19",
+  "process_address": "c/o Meridian Tower Partners REIT, 510 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "637 East 52nd Street Property LLC",
+  "dos_id": "2264218",
+  "filing_date": "2010-11-16",
+  "process_address": "c/o Falcon 52nd Holdings 46 LLC, 575 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Falcon 52nd Holdings 46 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Falcon 52nd Holdings 46 LLC",
+  "dos_id": "8531380",
+  "filing_date": "2023-11-21",
+  "process_address": "c/o Lattice Urban Properties Trust, 739 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "311 West 57th Street Property LLC",
+  "dos_id": "9507186",
+  "filing_date": "2017-08-19",
+  "process_address": "c/o Garnet 57th Holdings 47 LLC, 667 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Garnet 57th Holdings 47 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Garnet 57th Holdings 47 LLC",
+  "dos_id": "1688246",
+  "filing_date": "2019-10-21",
+  "process_address": "c/o Garnet 57th Mezz 47 LLC, 292 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Garnet 57th Mezz 47 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Garnet 57th Mezz 47 LLC",
+  "dos_id": "6394323",
+  "filing_date": "2024-08-17",
+  "process_address": "c/o Blue Pier Capital Holdings, 254 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "213 Water Street Property LLC",
+  "dos_id": "6531293",
+  "filing_date": "2008-09-22",
+  "process_address": "c/o Harbor Water Holdings 48 LLC, 495 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Harbor Water Holdings 48 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Harbor Water Holdings 48 LLC",
+  "dos_id": "5767195",
+  "filing_date": "2013-12-28",
+  "process_address": "c/o Granite Spire Properties Inc., 772 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "168 Hudson Street Property LLC",
+  "dos_id": "7070468",
+  "filing_date": "2005-06-10",
+  "process_address": "c/o Ivory Hudson Holdings 49 LLC, 284 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Ivory Hudson Holdings 49 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Ivory Hudson Holdings 49 LLC",
+  "dos_id": "4593556",
+  "filing_date": "2015-08-07",
+  "process_address": "c/o Ivory Hudson Mezz 49 LLC, 331 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Ivory Hudson Mezz 49 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Ivory Hudson Mezz 49 LLC",
+  "dos_id": "3307963",
+  "filing_date": "2009-02-10",
+  "process_address": "c/o Meridian Tower Partners REIT, 964 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "1580 Wall Street Owner LLC",
+  "dos_id": "5780297",
+  "filing_date": "2019-04-18",
+  "process_address": "c/o Juniper Wall Holdings 50 LLC, 344 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Juniper Wall Holdings 50 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Juniper Wall Holdings 50 LLC",
+  "dos_id": "6192009",
+  "filing_date": "2020-04-12",
+  "process_address": "c/o Granite Spire Properties Inc., 794 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "1577 Maiden Lane Owner LLC",
+  "dos_id": "3689594",
+  "filing_date": "2013-08-17",
+  "process_address": "c/o Keystone Maiden Holdings 51 LLC, 250 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Keystone Maiden Holdings 51 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Keystone Maiden Holdings 51 LLC",
+  "dos_id": "8339571",
+  "filing_date": "2007-04-27",
+  "process_address": "c/o Keystone Maiden Mezz 51 LLC, 561 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Keystone Maiden Mezz 51 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Keystone Maiden Mezz 51 LLC",
+  "dos_id": "6865064",
+  "filing_date": "2005-07-02",
+  "process_address": "c/o Blue Pier Capital Holdings, 505 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "792 West 34th Street Owner LLC",
+  "dos_id": "2329187",
+  "filing_date": "2005-05-07",
+  "process_address": "c/o Granite Spire Properties Inc., 955 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "868 Varick Street Owner LLC",
+  "dos_id": "1026245",
+  "filing_date": "2024-06-08",
+  "process_address": "c/o Summit Ledger Office Fund, 684 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "1362 Park Avenue South Property LLC",
+  "dos_id": "5045421",
+  "filing_date": "2008-10-24",
+  "process_address": "c/o Nimbus Avenue Holdings 54 LLC, 874 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Nimbus Avenue Holdings 54 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Nimbus Avenue Holdings 54 LLC",
+  "dos_id": "6578736",
+  "filing_date": "2009-01-12",
+  "process_address": "c/o Nimbus Avenue Mezz 54 LLC, 659 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Nimbus Avenue Mezz 54 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Nimbus Avenue Mezz 54 LLC",
+  "dos_id": "6679880",
+  "filing_date": "2010-11-15",
+  "process_address": "c/o Harborline Realty Trust, 812 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "278 Park Avenue Fee LLC",
+  "dos_id": "6568772",
+  "filing_date": "2013-02-26",
+  "process_address": "c/o Onyx Park Holdings 55 LLC, 476 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Onyx Park Holdings 55 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Onyx Park Holdings 55 LLC",
+  "dos_id": "8330827",
+  "filing_date": "2017-12-15",
+  "process_address": "c/o Onyx Park Mezz 55 LLC, 495 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Onyx Park Mezz 55 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Onyx Park Mezz 55 LLC",
+  "dos_id": "6688090",
+  "filing_date": "2010-08-23",
+  "process_address": "c/o Blue Pier Capital Holdings, 609 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "548 Madison Avenue Owner LLC",
+  "dos_id": "8501590",
+  "filing_date": "2006-12-28",
+  "process_address": "c/o Pinnacle Madison Holdings 56 LLC, 461 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Pinnacle Madison Holdings 56 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Pinnacle Madison Holdings 56 LLC",
+  "dos_id": "8297090",
+  "filing_date": "2013-11-26",
+  "process_address": "c/o Meridian Tower Partners REIT, 158 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "746 Lexington Avenue Owner LLC",
+  "dos_id": "7241348",
+  "filing_date": "2019-02-19",
+  "process_address": "c/o Quarry Lexington Holdings 57 LLC, 240 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Quarry Lexington Holdings 57 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Quarry Lexington Holdings 57 LLC",
+  "dos_id": "9882862",
+  "filing_date": "2016-07-11",
+  "process_address": "c/o Meridian Tower Partners REIT, 765 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "234 Fifth Avenue Owner LLC",
+  "dos_id": "2472884",
+  "filing_date": "2015-11-12",
+  "process_address": "c/o Raven Fifth Holdings 58 LLC, 826 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Raven Fifth Holdings 58 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Raven Fifth Holdings 58 LLC",
+  "dos_id": "2089496",
+  "filing_date": "2022-09-10",
+  "process_address": "c/o Summit Ledger Office Fund, 407 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "742 Avenue of the Americas Property LLC",
+  "dos_id": "2244282",
+  "filing_date": "2019-08-22",
+  "process_address": "c/o Sterling the Holdings 59 LLC, 629 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Sterling the Holdings 59 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Sterling the Holdings 59 LLC",
+  "dos_id": "6779998",
+  "filing_date": "2009-09-21",
+  "process_address": "c/o Lattice Urban Properties Trust, 701 Park Avenue, New York, NY",
+  "related": []
+ },
+ {
+  "name": "888 Seventh Avenue Fee LLC",
+  "dos_id": "9950276",
+  "filing_date": "2007-09-21",
+  "process_address": "c/o Tidal Seventh Holdings 60 LLC, 272 Park Avenue, New York, NY",
+  "related": [
+   {
+    "name": "Tidal Seventh Holdings 60 LLC",
+    "relation": "managing member"
+   }
+  ]
+ },
+ {
+  "name": "Tidal Seventh Holdings 60 LLC",
+  "dos_id": "3586950",
+  "filing_date": "2010-11-20",
+  "process_address": "c/o Lattice Urban Properties Trust, 837 Park Avenue, New York, NY",
+  "related": []
+ }
+]

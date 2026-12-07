@@ -1,0 +1,24 @@
+name: lease_extractor
+version: "1.2.0"
+description: Extracts a cited lease comp from a lease PDF or broker email, then self-checks it.
+pattern: extract-then-reflect
+model: claude-opus-5-5
+model_candidates: [claude-haiku-5-5, claude-sonnet-5-5, claude-opus-5-5]
+prompt: lease_extractor
+prompt_label: production
+effort: low
+tools: [parse_document, search_documents, match_address, propose_writeback]
+budgets:
+  max_steps: 6
+  max_tool_calls: 12
+  max_cost_usd: 0.05
+  max_tokens: 120000
+thresholds:
+  auto_approve_confidence: 0.9
+  address_match_min: 0.85
+  max_reextract_attempts: 1
+escalation:
+  - confidence below auto_approve_confidence
+  - any citation fails the code check
+  - address not matched to a BBL
+  - budget exceeded
