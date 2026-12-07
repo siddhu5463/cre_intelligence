@@ -1,0 +1,47 @@
+name: ci
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env: {POSTGRES_USER: cre, POSTGRES_PASSWORD: cre, POSTGRES_DB: cre}
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U cre" --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with: {python-version: "3.12"}
+      - run: uv pip install --system -e ".[dev,postgres]"
+      - name: Lint
+        run: ruff check . && ruff format --check .
+      - name: Type check
+        run: mypy
+      - name: Unit + integration tests (SQLite)
+        run: pytest
+      - name: Smoke test against Postgres (queue, checkpointer, review flow)
+        env:
+          DATABASE_URL: postgresql+psycopg://cre:cre@localhost:5432/cre
+          CRE_LLM_PROVIDER: heuristic
+        run: |
+          cre seed
+          cre run "1310 Park Avenue" --ownership
+          python - <<'PY'
+          from cre.graphs.runner import create_job
+          from cre.worker import claim_next, process
+          jid, _ = create_job("data_quality", {"source": "seed"})
+          assert claim_next() == jid
+          process(jid)
+          PY
+
+  docker:
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t cre-intelligence:${{ github.sha }} .

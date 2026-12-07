@@ -1,0 +1,16 @@
+name: data_quality
+version: "1.0.0"
+description: Plans checks for a batch of stored comps, runs rules in code, proposes fixes in bulk.
+pattern: plan-and-execute
+model: claude-haiku-5-5
+prompt: data_quality
+tools: [lookup_property, match_address, propose_writeback]
+budgets:
+  max_steps: 4
+  max_tool_calls: 2000
+  max_cost_usd: 0.50
+thresholds:
+  duplicate_address_score: 0.9
+  rent_psf_min: 15
+  rent_psf_max: 400
+  llm_review_max_rows: 50

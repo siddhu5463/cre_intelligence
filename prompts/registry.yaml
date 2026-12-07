@@ -1,0 +1,11 @@
+# Prompt versions and deployment labels. CI promotes `staging` -> `production` after the
+# eval gate passes; rollback moves `production` back to `previous`.
+prompts:
+  lease_extractor:
+    labels: {production: v3, staging: v3, previous: v2}
+  ownership_researcher:
+    labels: {production: v1, staging: v1, previous: v1}
+  data_quality:
+    labels: {production: v1, staging: v1, previous: v1}
+  supervisor:
+    labels: {production: v1, staging: v1, previous: v1}

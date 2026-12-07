@@ -1,0 +1,42 @@
+# Quality bars the eval gate enforces on every pull request that touches agents/, prompts/ or graphs.
+# `heuristic` bars are regression gates for the offline baseline (set just under its measured
+# baseline). `anthropic`/`bedrock` bars are the targets for the Claude-backed agents: hold them
+# once a real baseline run confirms them.
+heuristic:
+  lease_extractor:
+    field_accuracy: {min: 0.82}
+    citation_validity: {min: 0.98}
+    fabricated_evidence_rate: {max: 0.01}
+    address_match_accuracy: {min: 0.84}
+    silent_error_rate: {max: 0.02}
+  ownership_researcher:
+    ownership_chain_accuracy: {min: 0.95}
+    final_parent_accuracy: {min: 0.95}
+    conflict_escalation_recall: {min: 1.0}
+    unsupported_hop_rate: {max: 0.0}
+  data_quality:
+    error_detection_precision: {min: 0.9}
+    error_detection_recall: {min: 0.8}
+  rag:
+    recall_at_5_hybrid_rerank: {min: 0.74}
+    mrr_hybrid_rerank: {min: 0.65}
+anthropic: &llm
+  lease_extractor:
+    field_accuracy: {min: 0.90}
+    citation_validity: {min: 0.98}
+    fabricated_evidence_rate: {max: 0.01}
+    address_match_accuracy: {min: 0.95}
+    silent_error_rate: {max: 0.02}
+    cost_per_job_usd: {max: 0.05}
+    p95_latency_s: {max: 30}
+  ownership_researcher:
+    ownership_chain_accuracy: {min: 0.80}
+    final_parent_accuracy: {min: 0.80}
+    conflict_escalation_recall: {min: 1.0}
+    unsupported_hop_rate: {max: 0.01}
+  data_quality:
+    error_detection_precision: {min: 0.9}
+    error_detection_recall: {min: 0.8}
+  rag:
+    recall_at_5_hybrid_rerank: {min: 0.8}
+bedrock: *llm

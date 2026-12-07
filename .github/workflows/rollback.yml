@@ -1,0 +1,43 @@
+# Manual rollback: move a prompt's production label back to its previous version and
+# re-tag the previous image as latest.
+name: rollback
+on:
+  workflow_dispatch:
+    inputs:
+      prompt:
+        description: "prompt to roll back (e.g. lease_extractor)"
+        required: true
+      image_tag:
+        description: "image tag to redeploy (short sha of the last good release)"
+        required: true
+
+permissions:
+  contents: write
+  packages: write
+
+jobs:
+  rollback:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with: {python-version: "3.12"}
+      - run: uv pip install --system pyyaml langfuse
+      - name: Roll back prompt label
+        env:
+          LANGFUSE_PUBLIC_KEY: ${{ secrets.LANGFUSE_PUBLIC_KEY }}
+          LANGFUSE_SECRET_KEY: ${{ secrets.LANGFUSE_SECRET_KEY }}
+          LANGFUSE_HOST: ${{ secrets.LANGFUSE_HOST }}
+        run: |
+          python scripts/promote_prompt.py rollback "${{ inputs.prompt }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -am "Roll back ${{ inputs.prompt }} prompt [skip ci]" && git push
+      - uses: docker/login-action@v3
+        with: {registry: ghcr.io, username: "${{ github.actor }}", password: "${{ secrets.GITHUB_TOKEN }}"}
+      - name: Re-tag previous image as latest
+        run: |
+          IMAGE=ghcr.io/${GITHUB_REPOSITORY,,}
+          docker pull $IMAGE:${{ inputs.image_tag }}
+          docker tag $IMAGE:${{ inputs.image_tag }} $IMAGE:latest
+          docker push $IMAGE:latest

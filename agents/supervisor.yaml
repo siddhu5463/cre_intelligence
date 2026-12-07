@@ -1,0 +1,8 @@
+name: supervisor
+version: "1.0.0"
+description: Routes each job to one specialist workflow. Structured output, no loop.
+pattern: router
+model: claude-haiku-5-5
+prompt: supervisor
+tools: []
+budgets: {max_steps: 1, max_tool_calls: 0, max_cost_usd: 0.002}
